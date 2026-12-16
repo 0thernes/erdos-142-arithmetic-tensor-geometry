@@ -1,0 +1,27 @@
+{
+  "title": "Arithmetic Tensor Geometry for Erdős Problem #142: k-Cycle Behrend Extraction, Two-Error Slice-Rank Rigidity, Adelic Smith CRT Dominance, Fontaine-Witt Powerful 3-AP Obstructions, and the Regular k-Gon Cut-Rank Law",
+  "upload_type": "publication",
+  "publication_type": "preprint",
+  "description": "Zero-Mathlib, six-kernel-verified Lean 4.35.0 development proving five self-contained pillars bridging arithmetic tensor geometry to Erdős Problem #142: all-k cycle Behrend extraction (k >= 3), two-error minor divisibility + Hadamard/AM-GM rigidity & sharp rank-1 impostors, cleared-integer adelic Smith comparison + multi-prime CRT dominance, Fontaine two-layer jets + Witt-carry 3-APs + powerful 3-AP modular obstructions and certified zero gap d <= 23, and the novel telescopic MDS cut-integrand yielding the regular k-gon 2 cos(pi/k) spectral law + finite-n Bose-Fermi duality.",
+  "creators": [
+    {
+      "name": "Donahue, Alexander Stephen",
+      "affiliation": "Independent Researcher, Spokane, Washington, USA",
+      "orcid": "0009-0006-8168-9648"
+    }
+  ],
+  "license": "Apache-2.0",
+  "keywords": [
+    "Erdős Problem #142",
+    "arithmetic tensor geometry",
+    "Behrend sphere",
+    "slice rank",
+    "adelic Smith factors",
+    "Fontaine jets",
+    "powerful numbers",
+    "abelian code duality",
+    "Lean 4",
+    "formal verification"
+  ],
+  "notes": "Preprint; not externally peer reviewed. Erdős Problem #142 remains open worldwide. External December 2026 preprints are unrefereed and never imported as axioms. AI assistants were used under human direction; all formal theorems are verified across six independent Lean 4.35.0 checkers and two zero-float Python verifiers."
+}

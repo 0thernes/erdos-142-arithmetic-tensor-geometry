@@ -1,0 +1,7 @@
+# Limitations and Honest Verification Boundaries
+
+1. **Erdős Problem #142 remains OPEN worldwide.** These five pillars establish exact machine-checked bridges from arithmetic tensor geometry to $k$-AP constraint tensors, adelic CRT moduli, and powerful 3-APs; they do not resolve the asymptotic value of $r_k(N)$ or prove Beal's conjecture.
+2. **Zero external-preprint axioms.** Recent December 2026 preprints on arithmetic tensor geometry, adelic comparison, and Fontaine jets are unrefereed and are cited strictly for conceptual motivation—zero external results are assumed as Lean axioms.
+3. **Finite range of powerful 3-AP zero gap.** Zero powerful 3-APs for $1 \le d \le 23$ is machine-checked in Lean 4 up to $n + d \le 500$ and verified in exact Python up to $n + d \le 10^6$; all-integer non-existence for small steps (e.g., $d = 1$, three consecutive powerful numbers) remains a classical open problem.
+4. **`lean4lean` binary compatibility note.** Upstream `lean4lean` is transparently logged as skipped because its binary does not yet parse Lean 4.35 module headers; six independent checkers (`lean`, `leanchecker`, `leanchecker-paranoid`, `con-leche`, `con-ron`, and Rust `nanoda_bin`) all pass.
+5. **Preprint & AI-assistance disclosure.** This repository accompanies an unrefereed independent preprint. AI assistants were used under human direction in formalization engineering and exposition; every formal claim is verified by six independent kernels and two zero-float Python verifiers.

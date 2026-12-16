@@ -1,0 +1,48 @@
+name = "erdos-142-atg"
+version = "1.0.0"
+defaultTargets = [
+  "ATGKCycleBehrend",
+  "ATGTwoErrorSliceRank",
+  "ATGAdelicSmith",
+  "ATGFontaineWittPowerful",
+  "ATGAbelianCodeDuality",
+  "PalomarChallenge",
+  "PalomarSolution",
+  "NonVacuity",
+  "AdversarialTests",
+  "VerifyAxioms"
+]
+
+[leanOptions]
+autoImplicit = false
+relaxedAutoImplicit = false
+
+[[lean_lib]]
+name = "ATGKCycleBehrend"
+
+[[lean_lib]]
+name = "ATGTwoErrorSliceRank"
+
+[[lean_lib]]
+name = "ATGAdelicSmith"
+
+[[lean_lib]]
+name = "ATGFontaineWittPowerful"
+
+[[lean_lib]]
+name = "ATGAbelianCodeDuality"
+
+[[lean_lib]]
+name = "PalomarChallenge"
+
+[[lean_lib]]
+name = "PalomarSolution"
+
+[[lean_lib]]
+name = "NonVacuity"
+
+[[lean_lib]]
+name = "AdversarialTests"
+
+[[lean_lib]]
+name = "VerifyAxioms"

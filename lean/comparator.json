@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0.0",
+  "challenge_module": "PalomarChallenge",
+  "solution_module": "PalomarSolution",
+  "lean_toolchain": "leanprover/lean4:v4.35.0",
+  "allowed_axioms": ["propext", "Classical.choice", "Quot.sound"],
+  "forbid_sorry": true,
+  "forbid_native_decide": true,
+  "targets": [
+    {
+      "challenge_def": "PalomarChallenge.Target_PillarI_KCycle_Behrend_Extraction",
+      "solution_thm": "PalomarSolution.solve_Target_PillarI_KCycle_Behrend_Extraction"
+    },
+    {
+      "challenge_def": "PalomarChallenge.Target_PillarII_TwoError_Rigidity",
+      "solution_thm": "PalomarSolution.solve_Target_PillarII_TwoError_Rigidity"
+    },
+    {
+      "challenge_def": "PalomarChallenge.Target_PillarII_Rank1_Impostors",
+      "solution_thm": "PalomarSolution.solve_Target_PillarII_Rank1_Impostors"
+    },
+    {
+      "challenge_def": "PalomarChallenge.Target_PillarIII_Adelic_Smith_CRT",
+      "solution_thm": "PalomarSolution.solve_Target_PillarIII_Adelic_Smith_CRT"
+    },
+    {
+      "challenge_def": "PalomarChallenge.Target_PillarIV_Fontaine_Witt",
+      "solution_thm": "PalomarSolution.solve_Target_PillarIV_Fontaine_Witt"
+    },
+    {
+      "challenge_def": "PalomarChallenge.Target_PillarIV_Powerful_3AP_Census",
+      "solution_thm": "PalomarSolution.solve_Target_PillarIV_Powerful_3AP_Census"
+    },
+    {
+      "challenge_def": "PalomarChallenge.Target_PillarV_Telescopic_KAP_Spectral",
+      "solution_thm": "PalomarSolution.solve_Target_PillarV_Telescopic_KAP_Spectral"
+    },
+    {
+      "challenge_def": "PalomarChallenge.Target_PillarV_Bose_Fermi_Duality",
+      "solution_thm": "PalomarSolution.solve_Target_PillarV_Bose_Fermi_Duality"
+    }
+  ]
+}

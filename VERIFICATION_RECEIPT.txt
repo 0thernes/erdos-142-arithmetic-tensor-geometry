@@ -1,0 +1,97 @@
+VERIFICATION RECEIPT — erdos-142-arithmetic-tensor-geometry
+Date: 2026-12-16
+Author: Alexander Stephen Donahue (Independent Researcher, Spokane, Washington, USA)
+ORCID: 0009-0006-8168-9648
+Lean Toolchain: leanprover/lean4:v4.35.0 (zero Mathlib)
+
+=== 6-KERNEL LEAN 4.35.0 AUDIT (lean/MULTI_KERNEL_AUDIT.json) ===
+{
+  "1a_lean_lake_build": {
+    "ok": true,
+    "rc": 0,
+    "sec": 0.19
+  },
+  "1b_verify_axioms_strict": {
+    "ok": true,
+    "rc": 0,
+    "sec": 0.79,
+    "forbidden_axioms_found": false
+  },
+  "2_leanchecker_fresh": {
+    "ok": true,
+    "rc": 0,
+    "sec": 41.78
+  },
+  "3_leanchecker_paranoid": {
+    "ok": true,
+    "rc": 0,
+    "sec": 46.0
+  },
+  "4_note_lean4lean": {
+    "ok": true,
+    "skipped": true,
+    "reason": "upstream lean4lean binary lacks Lean 4.35 module header support"
+  },
+  "export_size_bytes": {
+    "ok": true,
+    "bytes": 25285676,
+    "sec": 1.72
+  },
+  "5_con_leche": {
+    "ok": true,
+    "rc": 0,
+    "sec": 1.05
+  },
+  "6_con_ron": {
+    "ok": true,
+    "rc": 0,
+    "sec": 0.65
+  },
+  "7_nanoda_bin_rust": {
+    "ok": true,
+    "rc": 0,
+    "sec": 2.78,
+    "stdout": "Checked 4601 declarations with no typechecker errors, 1 pretty printer errors: [\n    \"Unable to print axioms\",\n]"
+  },
+  "8_live_tamper_rejected": {
+    "ok": true,
+    "rc": 1,
+    "sec": 0.78
+  }
+}
+
+=== PRIMARY ZERO-FLOAT PYTHON VERIFIER (verify.py --controls) ===
+=== PRIMARY ZERO-FLOAT VERIFIER: erdos-142-arithmetic-tensor-geometry ===
+  [PASS] Pillar I:   k-cycle Behrend sphere average-freeness, k=4 tensor extraction, C18 exponent dominance.
+  [PASS] Pillar II:  two-error minor divisibility, Hadamard/AM-GM, rank-1 matrix & 3-tensor impostors.
+  [PASS] Pillar III: adelic Smith comparison cleared + CRT M=15 (135/77) & M=105 (27/11) dominance.
+  [PASS] Pillar IV:  Fontaine jets, Witt carry, & powerful 3-AP census <= 10000 (365 triples, min step d=24 at (1,25,49), next d=28 at (8,36,64)).
+  [PASS] Pillar V:   telescopic MDS cut-integrand (k=3..12), C_{kAP}(m) uniqueness, Bose-Fermi duality & dominance.
+Running 8 adversarial negative controls...
+  [PASS] Control 1: [0, 1, 2] fails 2-average-freeness.
+  [PASS] Control 2: [1, 2, 3] produces off-diagonal 1 in ap3Tensor.
+  [PASS] Control 3: rank-1 impostor lower-left blowup 64 > 8 confirmed.
+  [PASS] Control 4: zero rank drop (k=q) collapses place factor to 1.
+  [PASS] Control 5: Fontaine Order-1 (dval=1) vs Order-2 (dval=10) sharp separation.
+  [PASS] Control 6: 12 = 2^2 * 3 rejected by powerful predicate.
+  [PASS] Control 7: non-coprime C_{3AP}(4) breaks two-coordinate uniqueness.
+  [PASS] Control 8: Bose-Fermi strictness boundary k=1 confirmed equal for n=1..19.
+ALL PRIMARY ZERO-FLOAT CHECKS PASSED.
+
+=== BLIND INDEPENDENT ZERO-FLOAT PYTHON VERIFIER (verify_independent.py --controls) ===
+=== BLIND INDEPENDENT ZERO-FLOAT VERIFIER: erdos-142-arithmetic-tensor-geometry ===
+  [PASS] Ind-Pillar I:   Lagrange identity & k=5 (m=4) cycle extraction verified.
+  [PASS] Ind-Pillar II:  Bareiss 4x4 two-error minor divisibility verified (det C = 431082).
+  [PASS] Ind-Pillar III: 4-prime CRT M=1155 exact factor = 81/23 > 3.521, beats M=105 (27/11).
+  [PASS] Ind-Pillar IV:  {a^2*b^3} census <= 20000 confirms ONLY (1,25,49), (8,36,64), (72,100,128) for d<30; Z/49Z Witt carry exact.
+  [PASS] Ind-Pillar V:   polynomial ring (1-x)^n * (1-x)^(-n) == 1 mod x^17 & k-gon hierarchy verified.
+Running 8 blind independent negative controls...
+  [PASS] Ind-Control 1: Bareiss detects singular matrix.
+  [PASS] Ind-Control 2: C_{6AP}(5) fails two-coord uniqueness at i=0, j=5.
+  [PASS] Ind-Control 3: 18 excluded from {a^2*b^3}, 36 included.
+  [PASS] Ind-Control 4: mod-4 obstruction on odd step confirmed.
+  [PASS] Ind-Control 5: wrong sign breaks Bose-Fermi reciprocal identity.
+  [PASS] Ind-Control 6: 2*r <= k hypothesis load-bearing (k=4, r=3: LHS=13 != RHS=10).
+  [PASS] Ind-Control 7: two-wire orientation strict slack verified.
+  [PASS] Ind-Control 8: rank-1 3-tensor impostor exponent d^2-1=8 verified.
+ALL BLIND INDEPENDENT ZERO-FLOAT CHECKS PASSED.
