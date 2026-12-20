@@ -37,8 +37,12 @@ jobs:
 
       - name: Strict Axiom Audit (-DwarningAsError=true)
         working-directory: lean
+        run: lake env lean -DwarningAsError=true VerifyAxioms.lean > "$RUNNER_TEMP/axioms.txt"
+
+      - name: Compare the inventory and named Lean dependencies
         run: |
-          lake env lean -DwarningAsError=true VerifyAxioms.lean
+          git ls-files -z > "$RUNNER_TEMP/paths"
+          python3 -B scripts/check_evidence.py --tracked "$RUNNER_TEMP/paths" --axioms "$RUNNER_TEMP/axioms.txt"
 
       - name: Verify Zero sorry/admit/native_decide in Code
         working-directory: lean

@@ -1,7 +1,7 @@
 cff-version: 1.2.0
-message: "If you use this preprint or Lean 4 formalization, please cite it as below."
+message: "Cite release v1.0.1 for the paper and formalization. For later verification changes, also record the Git commit."
 title: "Arithmetic Tensor Geometry for Erdős Problem #142: k-Cycle Behrend Extraction, Two-Error Slice-Rank Rigidity, Adelic Smith CRT Dominance, Fontaine-Witt Powerful 3-AP Obstructions, and the Regular k-Gon Cut-Rank Law"
-version: "1.0.0"
+version: "1.0.1"
 date-released: "2026-12-16"
 authors:
   - family-names: "Donahue"

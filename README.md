@@ -1,5 +1,9 @@
 # Arithmetic Tensor Geometry for Erdős Problem #142
 
+**[Research release v1.0.1](https://github.com/0thernes/erdos-142-arithmetic-tensor-geometry/releases/tag/v1.0.1)** · [Reproduce the checks](REPLICATION.md) · [Dependencies of 54 named declarations](lean/ExpectedAxioms.txt)
+
+The [eight comparison targets](lean/PalomarChallenge.lean) and their [proofs](lean/PalomarSolution.lean) are separate from the finite Python tests. The dependency comparison covers the declarations requested by [VerifyAxioms.lean](lean/VerifyAxioms.lean). The historical multi-kernel receipt records its own run.
+
 **Author:** Alexander Stephen Donahue (Independent Researcher, Spokane, Washington, USA)  
 **ORCID:** [0009-0006-8168-9648](https://orcid.org/0009-0006-8168-9648) · **Contact:** `0_0@0thernes.art` · **GitHub:** [0thernes](https://github.com/0thernes)  
 **License:** Apache-2.0 (`Copyright 2026 Alexander Stephen Donahue`) · **Toolchain:** Lean `4.35.0` (zero Mathlib)
