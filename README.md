@@ -8,7 +8,7 @@ The [eight comparison targets](lean/PalomarChallenge.lean) and their [proofs](le
 **ORCID:** [0009-0006-8168-9648](https://orcid.org/0009-0006-8168-9648) · **Contact:** `0_0@0thernes.art` · **GitHub:** [0thernes](https://github.com/0thernes)  
 **License:** Apache-2.0 (`Copyright 2026 Alexander Stephen Donahue`) · **Toolchain:** Lean `4.35.0` (zero Mathlib)
 
-> **Honest Status Notice:** Erdős Problem #142 (asymptotics of $r_k(N)$) remains **OPEN** worldwide. Inspired by December 2026 arithmetic tensor geometry (ATG), superadditive adelic comparison (SAC), and Fontaine two-layer jet frameworks, this repository establishes and **unconditionally proves from scratch** (zero external axioms, zero Mathlib) five mathematical pillars connecting arithmetic tensor geometry directly to progression-free sets, $k$-AP constraint tensors, and powerful 3-APs. This preprint has not undergone external journal peer review.
+> **Honest Status Notice:** Erdős Problem #142 (asymptotics of $r_k(N)$) remains **OPEN** worldwide. Inspired by December 2026 arithmetic tensor geometry (ATG), superadditive adelic comparison (SAC), and Fontaine two-layer jet frameworks, this repository records Lean 4.35.0 proofs of the named finite and algebraic statements in the five pillars below. Those proofs use no Mathlib. They do not give an asymptotic formula for $r_k(N)$, and they do not import the cited December 2026 preprints as axioms. This preprint has not undergone external journal peer review.
 
 ---
 
